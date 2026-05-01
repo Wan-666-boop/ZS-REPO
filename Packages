@@ -1,0 +1,15 @@
+Package: zs
+Version: 1.0.0
+Architecture: all
+Maintainer: Wanwan <13598132851@163.com>
+Filename: ./zs_1.0.0_all.deb
+Size: 2444
+MD5sum: 25b7115e07a42b51a29e58bf3dec02c5
+SHA1: 9bd8791efe44092b5f09227630b580822c0bcb2b
+SHA256: c9315caeb8c261f05d29edd5c9f1c2a84395dbc26e946afef957d8064fb603d7
+Section: utils
+Priority: optional
+Description: ZS - Fast and Tiny Compression Tool
+ A simple, fast, and lightweight compression tool for .zs format.
+ Depends: python
+
